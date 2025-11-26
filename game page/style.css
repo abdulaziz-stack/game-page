@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+    background-image: url(image/game.webp);
+    background-size: cover;
+
+}
+header {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(49, 48, 48);
+    border: 1px solid rgb(207, 137, 39);
+    padding: 10px;
+}
+.logo {
+    color: white;
+}
+i {
+    color: rgb(207, 137, 39);
+}
+span {
+    color: rgb(207, 137, 39);
+}
+.nav-links {
+    display: flex;
+    gap: 10px;
+}
+.nav-links a {
+    color: white;
+}
+.button1 {
+    background-color: rgb(207, 137, 39);
+    color: black;
+    border: none;
+    border-radius: 11px;
+    padding: 6px 12px;
+}
+.intro-home {
+    text-align: start;
+    margin-top: 210px;
+    padding-left: 80px;
+    color: white;
+    
+}
+.button2 {
+    border: none;
+    border-radius: 13px;
+    background-color: rgb(207, 137, 39);
+    color: black;
+    width: 100px;
+    padding: 8px 15px;
+    margin-top: 12px;
+}
